@@ -2,7 +2,7 @@
 
 ## Mar 2025
 - [ ] Neural Discrete Representation Learning (VQ-VAE)
-- [ ] [Deep Dive into LLMs like ChatGPT](https://youtu.be/7xTGNNLPyMI?feature=shared)
+- [ ] Deep Dive into LLMs like ChatGPT | [Youtube](https://youtu.be/7xTGNNLPyMI?feature=shared)
 
 ## Feb 2025
 - [x] Generative Adversarial Nets
