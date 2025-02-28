@@ -1,12 +1,10 @@
 # 2025-Spring
 
-## Feb 2025
-
-### Up Next:
+## Mar 2025
 - [ ] Neural Discrete Representation Learning (VQ-VAE)
 - [ ] [Deep Dive into LLMs like ChatGPT](https://youtu.be/7xTGNNLPyMI?feature=shared)
 
-### Completed:
+## Feb 2025
 - [x] Generative Adversarial Nets
 - [x] Auto-Encoding Variational Bayes (VAE)
 - [x] NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis
