@@ -1,7 +1,8 @@
 # 2025-Spring
 
 ## Mar 2025
-- [ ] Neural Discrete Representation Learning (VQ-VAE)
+- [x] Denoising Diffusion Probabilistic Models
+- [x] Neural Discrete Representation Learning (VQ-VAE)
 - [x] Deep Dive into LLMs like ChatGPT | [Youtube](https://youtu.be/7xTGNNLPyMI?feature=shared)
 
 ## Feb 2025
