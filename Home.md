@@ -2,6 +2,7 @@
 [Prompt Template](https://github.com/Paper-Reading-Study/2025-Spring/wiki/Prompt-Template)
 
 ## Mar 2025
+- [x] The Llama 3 Herd of Models
 - [x] Denoising Diffusion Probabilistic Models (1/2)
 - [x] Neural Discrete Representation Learning (VQ-VAE)
 - [x] Deep Dive into LLMs like ChatGPT | [Youtube](https://youtu.be/7xTGNNLPyMI?feature=shared)
