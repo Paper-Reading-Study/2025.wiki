@@ -1,6 +1,8 @@
 # 2025-Spring
 [Prompt Template](https://github.com/Paper-Reading-Study/2025-Spring/wiki/Prompt-Template)
 
+Find the reviews on the right sidebar ->
+
 ## Mar 2025
 - [x] The Llama 3 Herd of Models
 - [x] Denoising Diffusion Probabilistic Models (1/2)
