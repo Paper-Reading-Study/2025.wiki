@@ -3,6 +3,9 @@
 
 Find the reviews on the sidebar ->
 
+## Apr 2025
+- [x] KAN: KOLMOGOROV–ARNOLD NETWORKS
+
 ## Mar 2025
 - [x] The Llama 3 Herd of Models
 - [x] Denoising Diffusion Probabilistic Models
