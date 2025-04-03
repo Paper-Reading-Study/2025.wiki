@@ -1,7 +1,6 @@
 # 2025
 [Prompt Template](https://github.com/Paper-Reading-Study/2025-Spring/wiki/Prompt-Template)
 
-Find the reviews on the sidebar ->
 
 ## Apr 2025
 - [x] [KAN: Kolmogorov-Arnold Networks](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.04.03%5D-KAN:-Kolmogorov%E2%80%90Arnold-Networks)
