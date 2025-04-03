@@ -4,7 +4,7 @@
 Find the reviews on the sidebar ->
 
 ## Apr 2025
-- [x] KAN: KOLMOGOROV–ARNOLD NETWORKS
+- [x] KAN: Kolmogorov-Arnold Networks
 
 ## Mar 2025
 - [x] The Llama 3 Herd of Models
