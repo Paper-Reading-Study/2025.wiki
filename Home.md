@@ -4,7 +4,7 @@
 Find the reviews on the sidebar ->
 
 ## Apr 2025
-- [x] KAN: Kolmogorov-Arnold Networks
+- [x] [KAN: Kolmogorov-Arnold Networks](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.04.03%5D-KAN:-Kolmogorov%E2%80%90Arnold-Networks)
 
 ## Mar 2025
 - [x] The Llama 3 Herd of Models
