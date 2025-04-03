@@ -3,7 +3,7 @@
         <details>
             <summary>📖 <strong>April</strong></summary>
             <ul>
-                <li><a href="https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.04.03%5D-KAN:-Kolmogorov%E2%80%93Arnold-Networks">KAN: Kolmogorov–Arnold Networks</a></li>
+                <li><a href="https://github.com/Paper-Reading-Study/2025/wiki/%5B25.04.03%5D-KAN:-Kolmogorov%E2%80%90Arnold-Networks">KAN: Kolmogorov–Arnold Networks</a></li>
             </ul>
         </details>
         <details>
