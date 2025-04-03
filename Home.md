@@ -1,4 +1,4 @@
-# 2025-Spring
+# 2025
 [Prompt Template](https://github.com/Paper-Reading-Study/2025-Spring/wiki/Prompt-Template)
 
 Find the reviews on the sidebar ->
