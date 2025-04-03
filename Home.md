@@ -7,23 +7,23 @@ Find the reviews on the sidebar ->
 - [x] [KAN: Kolmogorov-Arnold Networks](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.04.03%5D-KAN:-Kolmogorov%E2%80%90Arnold-Networks)
 
 ## Mar 2025
-- [x] The Llama 3 Herd of Models
-- [x] Denoising Diffusion Probabilistic Models
-- [x] Neural Discrete Representation Learning (VQ-VAE)
-- [x] Deep Dive into LLMs like ChatGPT | [Youtube](https://youtu.be/7xTGNNLPyMI?feature=shared)
+- [x] [The Llama 3 Herd of Models](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.03.18%5D-The-Llama-3-Herd-of-Models)
+- [x] [Denoising Diffusion Probabilistic Models](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.03.10%5D-Denoising-Diffusion-Probabilistic-Models)
+- [x] [Neural Discrete Representation Learning (VQ-VAE)](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.03.06%5D-Neural-Discrete-Representation-Learning-(VQ%E2%80%90VAE))
+- [x] [Deep Dive into LLMs like ChatGPT](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.03.04%5D-Deep-Dive-into-LLMs-like-ChatGPT-by-Andrej-Karpathy) | [Youtube](https://youtube.com/watch?v=7xTGNNLPyMI)
 
 ## Feb 2025
-- [x] Generative Adversarial Nets
-- [x] Auto-Encoding Variational Bayes (VAE)
-- [x] NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis
-- [x] Direct Preference Optimization: Your Language Model is Secretly a Reward Model
-- [x] RoFormer: Enhanced Transformer with Rotary Position Embedding
-- [x] Mamba: Linear-Time Sequence Modeling with Selective State Spaces  
-- [x] Robust Speech Recognition via Large-Scale Weak Supervision (Whisper)  
-- [x] Learning Transferable Visual Models From Natural Language Supervision (CLIP)
+- [x] [Generative Adversarial Nets](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.02.27%5D-Generative-Adversarial-Nets)
+- [x] [Auto-Encoding Variational Bayes (VAE)](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.02.24%5D-Auto%E2%80%90Encoding-Variational-Bayes)
+- [x] [NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.02.22%5D-NeRF:-Representing-Scenes-as-Neural-Radiance-Fields-for-View-Synthesis)
+- [x] [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.02.17%5D-Direct-Preference-Optimization:-Your-Language-Model-is-Secretly-a-Reward-Model)
+- [x] [RoFormer: Enhanced Transformer with Rotary Position Embedding](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.02.13%5D-RoFormer:-Enhanced-Transformer-with-Rotary-Position-Embedding)
+- [x] [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.02.10%5D-Mamba:-Linear%E2%80%90Time-Sequence-Modeling-with-Selective-State-Spaces)  
+- [x] [Robust Speech Recognition via Large-Scale Weak Supervision (Whisper)](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.02.06%5D-Robust-Speech-Recognition-via-Large%E2%80%90Scale-Weak-Supervision-(Whisper))  
+- [x] [Learning Transferable Visual Models From Natural Language Supervision (CLIP)](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.02.03%5D-Learning-Transferable-Visual-Models-From-Natural-Language-Supervision-(CLIP))
 
 ## Jan 2025
-- [x] An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (ViT)  
-- [x] BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding  
-- [x] Training Large Language Models to Reason in a Continuous Latent Space  
-- [x] Attention is All You Need  
+- [x] [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (ViT)](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.01.23%5D-An-Image-is-Worth-16x16-Words:-Transformers-for-Image-Recognition-at-Scale-(ViT))  
+- [x] [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.01.20%5D-BERT:-Pre%E2%80%90training-of-Deep-Bidirectional-Transformers-for-Language-Understanding)  
+- [x] [Training Large Language Models to Reason in a Continuous Latent Space](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.01.16%5D-Training-Large-Language-Models-to-Reason-in-a-Continuous-Latent-Space)  
+- [x] [Attention is All You Need](https://github.com/Paper-Reading-Study/2025-Spring/wiki/%5B25.01.13%5D-Attention-is-All-You-Need)
