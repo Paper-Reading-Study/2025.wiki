@@ -3,7 +3,7 @@
 
 
 ## Apr 2025
-- [ ] [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/pdf/2005.11401)
+- [ ] [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.04.10%5D-Retrieval%E2%80%90Augmented-Generation-for-Knowledge%E2%80%90Intensive-NLP-Tasks)
 - [x] [On the Biology of a Large Language Model](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.04.07%5D-On-the-Biology-of-a-Large-Language-Model)
 - [x] [KAN: Kolmogorov-Arnold Networks](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.04.03%5D-KAN:-Kolmogorov%E2%80%90Arnold-Networks)
 
