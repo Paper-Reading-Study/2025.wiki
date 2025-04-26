@@ -3,7 +3,7 @@
 
 
 ## Apr 2025
-- [ ] Neural Machine Translation by Jointly Learning to Align and Translate
+- [x] [Neural Machine Translation by Jointly Learning to Align and Translate](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.04.26%5D-Neural-Machine-Translation-by-Jointly-Learning-to-Align-and-Translate)
 - [x] [Solving Olympiad Geometry Without Human Demonstrations (AlphaGeometry)](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.04.17%5D-Solving-olympiad-geometry-without-human-demonstrations-(AlphaGeometry))
 - [x] [Welcome to the Era of Experience](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.04.14%5D-Welcome-to-the-Era-of-Experience)
 - [x] [Inference-Time Scaling for Generalist Reward Modeling](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.04.12%5D-Inference%E2%80%90Time-Scaling-for-Generalist-Reward-Modeling)
