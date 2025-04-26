@@ -3,6 +3,7 @@
 
 
 ## Apr 2025
+- [ ] Dropout: A Simple Way to Prevent Neural Networks from Overfitting
 - [x] [Neural Machine Translation by Jointly Learning to Align and Translate](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.04.26%5D-Neural-Machine-Translation-by-Jointly-Learning-to-Align-and-Translate)
 - [x] [Solving Olympiad Geometry Without Human Demonstrations (AlphaGeometry)](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.04.17%5D-Solving-olympiad-geometry-without-human-demonstrations-(AlphaGeometry))
 - [x] [Welcome to the Era of Experience](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.04.14%5D-Welcome-to-the-Era-of-Experience)
