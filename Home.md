@@ -1,6 +1,8 @@
 # 2025
 [Prompt Template](https://github.com/Paper-Reading-Study/2025-Spring/wiki/Prompt-Template)
 
+## May 2025
+- [ ] Trust Region Policy Optimization
 
 ## Apr 2025
 - [ ] Dropout: A Simple Way to Prevent Neural Networks from Overfitting
