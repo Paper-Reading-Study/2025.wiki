@@ -2,6 +2,7 @@
 [Prompt Template](https://github.com/Paper-Reading-Study/2025-Spring/wiki/Prompt-Template)
 
 ## May 2025
+- [ ] Proximal Policy Optimization
 - [x] [Trust Region Policy Optimization](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.03%5D-Trust-Region-Policy-Optimization)
 
 ## Apr 2025
