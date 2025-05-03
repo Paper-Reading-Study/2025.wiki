@@ -3,6 +3,7 @@
 
 ## May 2025
 - [ ] Proximal Policy Optimization
+- [ ] Layers at Similar Depths Generate Similar Activations Across LLM Architectures 
 - [x] [Trust Region Policy Optimization](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.03%5D-Trust-Region-Policy-Optimization)
 
 ## Apr 2025
