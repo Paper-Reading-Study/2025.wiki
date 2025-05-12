@@ -3,6 +3,7 @@
 
 ## May 2025
 - [ ] Brain and Behavior - Chapter 8: Attention and Consciousness
+- [x] [All Roads Lead to Likelihood: The Value of Reinforcement Learning in Fine-Tuning]()
 - [x] [Proximal Policy Optimization](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.08%5DProximal-Policy-Optimization)
 - [x] [Layers at Similar Depths Generate Similar Activations Across LLM Architectures](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.08%5D-Layers-at-Similar-Depths-Generate-Similar-Activations-Across-LLM-Architectures#paper-reading-study-notes)
 - [x] [Trust Region Policy Optimization](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.03%5D-Trust-Region-Policy-Optimization)
