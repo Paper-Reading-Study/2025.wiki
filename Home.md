@@ -2,7 +2,8 @@
 [Prompt Template](https://github.com/Paper-Reading-Study/2025-Spring/wiki/Prompt-Template)
 
 ## May 2025
-- [ ] [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity]()
+- [ ] next
+- [x] [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity]()
 - [x] [All Roads Lead to Likelihood: The Value of Reinforcement Learning in Fine-Tuning](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.12%5D-All-Roads-Lead-to-Likelihood:-The-Value-of-Reinforcement-Learning-in-Fine%E2%80%90Tuning)
 - [x] [Proximal Policy Optimization](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.08%5DProximal-Policy-Optimization)
 - [x] [Layers at Similar Depths Generate Similar Activations Across LLM Architectures](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.08%5D-Layers-at-Similar-Depths-Generate-Similar-Activations-Across-LLM-Architectures#paper-reading-study-notes)
