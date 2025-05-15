@@ -2,7 +2,7 @@
 [Prompt Template](https://github.com/Paper-Reading-Study/2025-Spring/wiki/Prompt-Template)
 
 ## May 2025
-- [ ] next
+- [ ] [FunSearch: Making new discoveries in mathematical sciences using Large Language Models]()
 - [x] [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.15%5D-Switch-Transformers:-Scaling-to-Trillion-Parameter-Models-with-Simple-and-Efficient-Sparsity)
 - [x] [All Roads Lead to Likelihood: The Value of Reinforcement Learning in Fine-Tuning](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.12%5D-All-Roads-Lead-to-Likelihood:-The-Value-of-Reinforcement-Learning-in-Fine%E2%80%90Tuning)
 - [x] [Proximal Policy Optimization](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.08%5DProximal-Policy-Optimization)
