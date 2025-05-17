@@ -2,6 +2,7 @@
 [Prompt Template](https://github.com/Paper-Reading-Study/2025-Spring/wiki/Prompt-Template)
 
 ## May 2025
+- [ ] [Group Normalization]()
 - [ ] [Continuous Thought Machines](https://pub.sakana.ai/ctm/)
 - [ ] [AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms]()
 - [x] [FunSearch: Making new discoveries in mathematical sciences using Large Language Models](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.17%5D-Mathematical-discoveries-from-program-search-with-large-language-models)
