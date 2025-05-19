@@ -4,7 +4,7 @@
 ## May 2025
 - [ ] [Group Normalization]()
 - [ ] [Continuous Thought Machines](https://pub.sakana.ai/ctm/)
-- [ ] [AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms]()
+- [ ] [AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.19%5D-AlphaEvolve:-A-coding-agent-for-scientific-and-algorithmic-discovery)
 - [x] [FunSearch: Making new discoveries in mathematical sciences using Large Language Models](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.17%5D-Mathematical-discoveries-from-program-search-with-large-language-models)
 - [x] [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.15%5D-Switch-Transformers:-Scaling-to-Trillion-Parameter-Models-with-Simple-and-Efficient-Sparsity)
 - [x] [All Roads Lead to Likelihood: The Value of Reinforcement Learning in Fine-Tuning](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.12%5D-All-Roads-Lead-to-Likelihood:-The-Value-of-Reinforcement-Learning-in-Fine%E2%80%90Tuning)
