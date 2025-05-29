@@ -3,7 +3,7 @@
 
 ## May 2025
 - [ ] 
-- [x] [Group Normalization]()
+- [x] [Group Normalization](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.29%5D-Group-Normalization)
 - [x] [Continuous Thought Machines](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.26%5D-Continuous-Thought-Machines)
 - [x] [AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.19%5D-AlphaEvolve:-A-coding-agent-for-scientific-and-algorithmic-discovery)
 - [x] [FunSearch: Making new discoveries in mathematical sciences using Large Language Models](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.17%5D-Mathematical-discoveries-from-program-search-with-large-language-models)
