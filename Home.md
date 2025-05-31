@@ -2,7 +2,8 @@
 [Prompt Template](https://github.com/Paper-Reading-Study/2025-Spring/wiki/Prompt-Template)
 
 ## Jun 2025
-- [ ] [Adam](https://arxiv.org/pdf/1412.6980)
+- [ ] 
+- [x] [Adam: A Method for Stochastic Optimization](https://arxiv.org/pdf/1412.6980)
 
 ## May 2025
 - [x] [Group Normalization](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.29%5D-Group-Normalization)
