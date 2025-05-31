@@ -2,7 +2,7 @@
 [Prompt Template](https://github.com/Paper-Reading-Study/2025-Spring/wiki/Prompt-Template)
 
 ## Jun 2025
-- [ ] 
+- [ ] [LoRA](https://arxiv.org/pdf/2106.09685)
 
 ## May 2025
 - [x] [Adam: A Method for Stochastic Optimization](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.05.31%5D-Adam:-A-Method-for-Stochastic-Optimization)
