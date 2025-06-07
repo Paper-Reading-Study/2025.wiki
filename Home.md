@@ -3,7 +3,7 @@
 
 ## Jun 2025
 - [ ] []
-- [ ] [DeTR](https://arxiv.org/pdf/2005.12872)
+- [ ] [DeTR](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.07%5D-End%E2%80%90to%E2%80%90End-Object-Detection-with-Transformers)
 - [x] [LoRA: Low-Rank Adaptation of Large Language Models](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.02%5D-LORA:-LOW%E2%80%90RANK-ADAPTATION-OF-LARGE-LANGUAGE-MODELS)
 
 ## May 2025
