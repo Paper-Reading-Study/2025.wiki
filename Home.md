@@ -3,11 +3,11 @@
 
 ## Jun 2025
 
-- [ ] [A Mathematical Theory of Communication Part V()
-- [ ] [A Mathematical Theory of Communication Part IV()
-- [ ] [A Mathematical Theory of Communication Part III()
-- [ ] [A Mathematical Theory of Communication Part II()
-- [x] [A Mathematical Theory of Communication Part I()
+- [ ] [A Mathematical Theory of Communication Part V]()
+- [ ] [A Mathematical Theory of Communication Part IV]()
+- [ ] [A Mathematical Theory of Communication Part III]()
+- [ ] [A Mathematical Theory of Communication Part II]()
+- [x] [A Mathematical Theory of Communication Part I]()
 - [x] [End-to-End Object Detection with Transformers](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.07%5D-End%E2%80%90to%E2%80%90End-Object-Detection-with-Transformers)
 - [x] [LoRA: Low-Rank Adaptation of Large Language Models](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.02%5D-LORA:-LOW%E2%80%90RANK-ADAPTATION-OF-LARGE-LANGUAGE-MODELS)
 
