@@ -5,7 +5,7 @@
 
 - [ ] [A Mathematical Theory of Communication Part V]()
 - [ ] [A Mathematical Theory of Communication Part IV]()
-- [ ] [A Mathematical Theory of Communication Part III]()
+- [x] [A Mathematical Theory of Communication Part III](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.16%5D-A-Mathematical-Theory-of-Communication-Part-III)
 - [x] [A Mathematical Theory of Communication Part II](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.12%5D-A-Mathematical-Theory-of-Communication)
 - [x] [A Mathematical Theory of Communication Part I](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.09%5D-A-Mathematical-Theory-of-Communication)
 - [x] [End-to-End Object Detection with Transformers](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.07%5D-End%E2%80%90to%E2%80%90End-Object-Detection-with-Transformers)
