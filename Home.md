@@ -3,7 +3,7 @@
 
 ## Jun 2025
 
-- [ ] [A Mathematical Theory of Communication Part V]()
+- [ ] [KL Divergence]()
 - [ ] [A Mathematical Theory of Communication Part IV]()
 - [x] [A Mathematical Theory of Communication Part III](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.16%5D-A-Mathematical-Theory-of-Communication-Part-III)
 - [x] [A Mathematical Theory of Communication Part II](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.12%5D-A-Mathematical-Theory-of-Communication)
