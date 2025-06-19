@@ -3,7 +3,7 @@
 
 ## Jun 2025
 
-- [ ] [KL Divergence]()
+- [ ] [KL Divergence](https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence)
 - [x] [A Mathematical Theory of Communication Part IV ~ V](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.19%5D-A-Mathematical-Theory-of-Communication-Part-IV-~-V)
 - [x] [A Mathematical Theory of Communication Part III](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.16%5D-A-Mathematical-Theory-of-Communication-Part-III)
 - [x] [A Mathematical Theory of Communication Part II](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.12%5D-A-Mathematical-Theory-of-Communication)
