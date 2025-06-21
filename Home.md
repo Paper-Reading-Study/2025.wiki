@@ -3,7 +3,7 @@
 
 ## Jun 2025
 
-- [ ] []
+- [ ] [Denoising Diffusion Probabilistic Models]()
 - [x] [KL Divergence](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.21%5D-Kullback%E2%80%90Leibler-Divergence)
 - [x] [A Mathematical Theory of Communication Part IV ~ V](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.19%5D-A-Mathematical-Theory-of-Communication-Part-IV-~-V)
 - [x] [A Mathematical Theory of Communication Part III](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.16%5D-A-Mathematical-Theory-of-Communication-Part-III)
