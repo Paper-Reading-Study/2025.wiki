@@ -3,6 +3,7 @@
 
 ## Jun 2025
 
+- [ ] [Non-Cooperative Games]()
 - [ ] [Denoising Diffusion Implicit Models]()
 - [x] [Denoising Diffusion Probabilistic Models](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.26%5D-Denoising-Diffusion-Probabilistic-Models)
 - [x] [Kullback–Leibler Divergence](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.21%5D-Kullback%E2%80%90Leibler-Divergence)
