@@ -4,7 +4,7 @@
 ## Jun 2025
 
 - [x] [Bitcoin: A Peer-to-Peer Electronic Cash System](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.30%5D-Bitcoin:-A-Peer%E2%80%90to%E2%80%90Peer-Electronic-Cash-System)
-- [ ] [Denoising Diffusion Implicit Models]()
+- [x] [Denoising Diffusion Implicit Models](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.30%5D-Denoising-Diffusion-Implicit-Models-(DDIM))
 - [x] [Non-Cooperative Games](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.28%5D-Non%E2%80%90Cooperative-Games)
 - [x] [Denoising Diffusion Probabilistic Models](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.26%5D-Denoising-Diffusion-Probabilistic-Models)
 - [x] [Kullback–Leibler Divergence](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.21%5D-Kullback%E2%80%90Leibler-Divergence)
