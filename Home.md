@@ -3,8 +3,8 @@
 
 ## Jun 2025
 
-- [ ] [High-Resolution Image Synthesis with Latent Diffusion Models]
-- [ ] [Deep Double Diffusion]
+- [ ] [High-Resolution Image Synthesis with Latent Diffusion Models]()
+- [ ] [Deep Double Diffusion]()
 - [x] [Bitcoin: A Peer-to-Peer Electronic Cash System](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.30%5D-Bitcoin:-A-Peer%E2%80%90to%E2%80%90Peer-Electronic-Cash-System)
 - [x] [Denoising Diffusion Implicit Models](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.30%5D-Denoising-Diffusion-Implicit-Models-(DDIM))
 - [x] [Non-Cooperative Games](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.06.28%5D-Non%E2%80%90Cooperative-Games)
