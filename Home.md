@@ -3,6 +3,7 @@
 
 ## July 2025
 - [ ] [High-Resolution Image Synthesis with Latent Diffusion Models]()
+- [ ] [Mastering the game of Go with deep neural networks and tree search]()
 - [x] [Score-Based Generative Modeling through Stochastic Differential Equations](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.07.03%5D-Score%E2%80%90Based-Generative-Modeling-through-Stochastic-Differential-Equations)
 - [x] [Deep Double Descent: Where Bigger Models and More Data Hurt](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.07.03%5D-Deep-Double-Descent:-Where-Bigger-Models-and-More-Data-Hurt)
 
