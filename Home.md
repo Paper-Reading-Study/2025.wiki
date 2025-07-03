@@ -3,8 +3,8 @@
 
 ## July 2025
 - [ ] [High-Resolution Image Synthesis with Latent Diffusion Models]()
-- [x] [Score-Based Generative Modeling through Stochastic Differential Equations]()
-- [x] [Deep Double Descent]()
+- [x] [Score-Based Generative Modeling through Stochastic Differential Equations](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.07.03%5D-Score%E2%80%90Based-Generative-Modeling-through-Stochastic-Differential-Equations)
+- [x] [Deep Double Descent](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.07.03%5D-Deep-Double-Descent:-Where-Bigger-Models-and-More-Data-Hurt)
 
 ## Jun 2025
 
