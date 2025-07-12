@@ -2,6 +2,7 @@
 [Prompt Template](https://github.com/Paper-Reading-Study/2025-Spring/wiki/Prompt-Template)
 
 ## July 2025
+- [ ] [Questioning Representational Optimism in Deep Learning: The Fractured Entangled Representation Hypothesis](https://arxiv.org/pdf/2505.11581)
 - [ ] [High-Resolution Image Synthesis with Latent Diffusion Models]()
 - [x] [Progress measures for grokking via mechanistic interpretability](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.07.12%5D-Progress-measures-for-grokking-via-mechanistic-interpretability)
 - [x] [Mastering the game of Go with deep neural networks and tree search](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.07.12%5D-Mastering-the-game-of-Go-with-deep-neural-networks-and-tree-search)
