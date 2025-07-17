@@ -3,6 +3,7 @@
 
 ## July 2025
 - [ ] [High-Resolution Image Synthesis with Latent Diffusion Models]()
+- [ ] [Highly accurate protein structure prediction with AlphaFold]()
 - [x] [Skillful joint probabilistic weather forecasting from marginals](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.07.17%5D-Skillful-joint-probabilistic-weather-forecasting-from-marginals)
 - [x] [Questioning Representational Optimism in Deep Learning: The Fractured Entangled Representation Hypothesis](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.07.14%5D-Questioning-Representational-Optimism-in-Deep-Learning:-The-Fractured-Entangled-Representation-Hypothesis)
 - [x] [Progress measures for grokking via mechanistic interpretability](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.07.12%5D-Progress-measures-for-grokking-via-mechanistic-interpretability)
