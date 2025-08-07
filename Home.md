@@ -4,6 +4,7 @@
 ## July 2025
 - [ ] [High-Resolution Image Synthesis with Latent Diffusion Models]()
 - [ ] [A Survey of Context Engineering for Large Language Models]()
+- [x] [Denoising Diffusion Implicit Models](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.08.07%5D-Denoising-Diffusion-Implicit-Models-%E2%80%90-2)
 - [x] [Accurate structure prediction of biomolecular interactions with AlphaFold 3](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.07.21%5D-Accurate-structure-prediction-of-biomolecular-interactions-with-AlphaFold-3)
 - [x] [Highly accurate protein structure prediction with AlphaFold](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.07.19%5D-Highly-accurate-protein-structure-prediction-with-AlphaFold)
 - [x] [Skillful joint probabilistic weather forecasting from marginals](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.07.17%5D-Skillful-joint-probabilistic-weather-forecasting-from-marginals)
