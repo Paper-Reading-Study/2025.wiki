@@ -4,7 +4,7 @@
 ## Aug 2025
 - [ ] [Yan: Foundational Interactive Video Generation](https://www.alphaxiv.org/abs/2508.08601)
 - [ ] [High-Resolution Image Synthesis with Latent Diffusion Models]()
-- [x] [Genie: Generative Interactive Environments]()
+- [x] [Genie: Generative Interactive Environments](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.08.16%5D-Genie:-Generative-Interactive-Environments)
 - [x] [Denoising Diffusion Implicit Models](https://github.com/Paper-Reading-Study/2025/wiki/%5B25.08.07%5D-Denoising-Diffusion-Implicit-Models-%E2%80%90-2)
 
 ## July 2025
